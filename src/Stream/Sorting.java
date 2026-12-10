@@ -16,7 +16,9 @@ public class Sorting {
 		
 		List<Integer> integerList = Arrays.asList(1,5,10,15,25,3,50,101,500,20);
 		
-		List<Integer> sortedList = integerList.stream().sorted().collect(Collectors.toList());
+		List<Integer> sortedList = integerList.stream()
+				.sorted()
+				.toList();
 		System.out.println(sortedList);
 		
 		//sorting and iterating using forEach method 

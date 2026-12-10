@@ -10,7 +10,10 @@ public class ReverseString {
 		
 		String name = "Bhushan Mali";
 		
-		List<String> stringList = IntStream.range(0, name.length()).mapToObj(i -> name.charAt(name.length() - i - 1)).map(String :: valueOf).toList();
+		List<String> stringList = IntStream.range(0, name.length())
+				.mapToObj(i -> name.charAt(name.length() - i - 1))
+				.map(String :: valueOf)
+				.toList();
 		stringList.forEach(System.out::print);
 	
 		char[] charArray = name.toCharArray();				// charArray[] = ['B','h','u','s','h','a','n','M','a','l','i'];

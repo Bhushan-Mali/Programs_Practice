@@ -2,7 +2,7 @@ package Multithreading;
 
 // Steps:
 // Extend the Thread class and override the run() method.
-// Create an instance of the subclass and call the start() method to initiate the thread.
+// Create an object of the subclass and call start() method to initiate the thread.
 
 // Rules:
 // Do not call the run() method directly; it will execute in the current thread instead of creating a new one.

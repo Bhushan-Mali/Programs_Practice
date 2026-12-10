@@ -7,7 +7,7 @@ import java.util.Comparator;
 // Problem statement : How can you sort ArrayList in descending order ?
 // Solution : first sort and then reverse list elements
 
-public class SortUsingArrayList {
+public class SortInReverseOrder {
 
     public static void main(String[] args) {
 

@@ -11,7 +11,7 @@ public class FindDuplicatesFromList {
     public static void findDuplicateElementsFromArray(List<Integer> intList){
         Set<Integer> set = new HashSet<>();
         List<Integer> duplicates = intList.stream()
-                .filter(element -> !set.add(element))
+                .filter(element -> !set.add(element))       // filters element which are not accepted by Set collection, because they are duplicates and Set doesn't allow duplicate elements
                 .toList();
         System.out.println("Duplicate elements from list:");
         duplicates.forEach(System.out::println);

@@ -18,12 +18,16 @@ public class ReverseElements {
         cousins.add("Bhushan");
         cousins.add("Resha");
 
-        List<String> sortedList = cousins.stream()
-                                    .sorted(Comparator.reverseOrder())
-                                    .toList();
+//        List<String> sortedList = cousins.stream()
+//                                    .sorted(Comparator.reverseOrder())
+//                                    .toList();
+//
+//        for(String names : sortedList){
+//            System.out.println(names);
+//        }
 
-        for(String names : sortedList){
-            System.out.println(names);
+        for(int i=cousins.size()-1; i>=0; i--) {
+            System.out.println(cousins.get(i));
         }
     }
 }
